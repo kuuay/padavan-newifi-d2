@@ -1,0 +1,3 @@
+#ifndef WIREGUARD_VERSION
+#define WIREGUARD_VERSION "3.0.20260805"
+#endif

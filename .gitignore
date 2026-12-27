@@ -1,0 +1,26 @@
+# Build artifacts
+trunk/romfs/
+trunk/images/
+trunk/stage/
+trunk/.config
+trunk/user/openvpn/openvpn-2.6.16.old/
+trunk/user/dropbear/dropbear-2025.88.old/
+toolchain/out/
+toolchain/dl/
+
+# Editor swap / backup files
+*.swp
+*.swo
+*~
+*.orig
+*.rej
+
+# miniupnpd build artifacts
+trunk/user/miniupnpd/miniupnpd-2.3.10/.configure.cache
+trunk/user/miniupnpd/miniupnpd-2.3.10/Makefile
+trunk/user/miniupnpd/miniupnpd-2.3.10/config.h
+trunk/user/miniupnpd/miniupnpd-2.3.10/config.mk
+
+# OS files
+.DS_Store
+Thumbs.db
